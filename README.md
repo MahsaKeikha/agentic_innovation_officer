@@ -1,3 +1,3 @@
 # Agentic Innovation Officer
 
-Multi-agent innovation strategy and portfolio system.
+Five-agent innovation strategy and portfolio system covering scouting, opportunities, experiments, portfolio management, and governance.
